@@ -1,0 +1,23 @@
+REST APIs and Flask (class notes)
+
+An API (Application Programming Interface) lets one program ask another program for data.
+A REST API uses web addresses called endpoints, like /api/items.
+
+HTTP methods say what you want to do:
+- GET reads data.
+- POST creates new data.
+- PUT updates existing data.
+- DELETE removes data.
+
+Status codes tell the client what happened:
+- 200 means OK.
+- 201 means something was created.
+- 404 means the endpoint or item was not found.
+- 500 means the server had an error.
+
+Flask is a small Python web framework. A route is created with the @app.route decorator.
+jsonify turns a Python dictionary into a JSON response.
+By default, Flask runs on port 5000. On macOS, the AirPlay Receiver also uses port 5000,
+so you may need to turn it off or pick another port such as 5001.
+
+JSON (JavaScript Object Notation) stores data as key-value pairs, like {"name": "FIU"}.
